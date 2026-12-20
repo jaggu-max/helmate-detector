@@ -1,0 +1,19 @@
+# Datasets
+trial_dataset_ready/
+combined_dataset_ready/
+VOC2028/
+helmet detection test dataset/
+Helmet Detection_YOLOv8.v1i.yolov8/
+
+# Training outputs
+runs/
+*.pt
+*.onnx
+
+# Python
+__pycache__/
+*.pyc
+
+# Certificates and secrets
+.ssl_cert/
+.env

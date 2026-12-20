@@ -1,0 +1,9 @@
+path: C:/VS CODE PROJECTS/helmate detector/balanced_dataset_ready
+train: train/images
+val: val/images
+test: test/images
+
+nc: 2
+names:
+  0: without_helmet
+  1: with_helmet
